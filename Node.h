@@ -13,6 +13,10 @@ class Node {
 
     public:
         Node(int min, int max);
+
+        void add_segment(std::vector<int> segment, int segment_ID);
+        std::vector<int> query(int query_point);
+
         void set_min(int new_min) { min = new_min; }
         void set_max(int new_max) { max = new_max; }
         void set_left(Node* new_left) { left = new_left; }
